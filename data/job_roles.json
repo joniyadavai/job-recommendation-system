@@ -1,0 +1,362 @@
+[
+  {
+    "id": "data_analyst",
+    "title": "Data Analyst",
+    "category": "Data & Analytics",
+    "seniority_level": "Mid Level",
+    "min_experience_years": 2,
+    "description": "We are seeking a detail-oriented and analytical Data Analyst who has hands-on experience in Python-based data analysis workflows including NumPy, Pandas, Matplotlib, Seaborn, and Scikit-learn for statistical modeling and exploratory data analysis. Strong SQL skills (MySQL, PostgreSQL, SQLite) are essential for querying and managing relational databases. Proficient in BI tools such as Power BI, Tableau, and Excel to develop interactive dashboards and reports. Experience with Git, Jupyter Notebook, and data storytelling.",
+    "required_skills": [
+      "Python",
+      "SQL",
+      "Pandas",
+      "NumPy",
+      "Power BI",
+      "Tableau",
+      "Excel",
+      "Data Visualization"
+    ],
+    "preferred_skills": [
+      "Matplotlib",
+      "Seaborn",
+      "Exploratory Data Analysis",
+      "Statistics",
+      "Git"
+    ],
+    "nice_to_have_skills": [
+      "Jupyter Notebook",
+      "Looker",
+      "Scikit-Learn",
+      "A/B Testing"
+    ]
+  },
+  {
+    "id": "data_scientist",
+    "title": "Data Scientist",
+    "category": "Data & Analytics",
+    "seniority_level": "Mid Level",
+    "min_experience_years": 3,
+    "description": "A Data Scientist extracts actionable insights from complex datasets, builds predictive machine learning models, and solves business problems using statistical techniques. Requires strong skills in Python (Pandas, NumPy, Scikit-learn), SQL, statistical modeling, feature engineering, and data visualization. Familiarity with cloud platforms (AWS, GCP, Azure), ML deployment (Docker, Flask, FastAPI), and version control (Git).",
+    "required_skills": [
+      "Python",
+      "Machine Learning",
+      "Scikit-Learn",
+      "Pandas",
+      "NumPy",
+      "SQL",
+      "Statistics"
+    ],
+    "preferred_skills": [
+      "Feature Engineering",
+      "Docker",
+      "FastAPI",
+      "AWS",
+      "Git",
+      "Data Visualization"
+    ],
+    "nice_to_have_skills": [
+      "Deep Learning",
+      "PyTorch",
+      "MLOps",
+      "A/B Testing"
+    ]
+  },
+  {
+    "id": "ml_engineer",
+    "title": "Machine Learning Engineer",
+    "category": "Artificial Intelligence",
+    "seniority_level": "Senior",
+    "min_experience_years": 4,
+    "description": "ML Engineers design, build, and deploy machine learning and deep learning systems at scale. Responsible for model training, hyperparameter tuning, optimization, and production inference pipelines. Deep expertise in Python, PyTorch, TensorFlow, Scikit-learn, MLOps tools (MLflow, Kubeflow), containerization with Docker and Kubernetes, and building high-performance REST APIs.",
+    "required_skills": [
+      "Python",
+      "PyTorch",
+      "TensorFlow",
+      "Machine Learning",
+      "Deep Learning",
+      "Docker",
+      "Kubernetes"
+    ],
+    "preferred_skills": [
+      "Scikit-Learn",
+      "MLOps",
+      "FastAPI",
+      "Git",
+      "CI/CD",
+      "AWS"
+    ],
+    "nice_to_have_skills": [
+      "MLflow",
+      "DVC",
+      "Transformers",
+      "Vector Databases"
+    ]
+  },
+  {
+    "id": "data_engineer",
+    "title": "Data Engineer",
+    "category": "Data & Analytics",
+    "seniority_level": "Mid Level",
+    "min_experience_years": 3,
+    "description": "Data Engineers build scalable and robust data pipelines using ETL/ELT tools and big data technologies. Expertise in Python, SQL, Apache Spark, Kafka, Airflow, Hadoop, and distributed computing. Strong experience with data warehousing (Snowflake, BigQuery, Redshift), data modeling, database design, and cloud storage architectures on AWS, GCP, or Azure.",
+    "required_skills": [
+      "Python",
+      "SQL",
+      "Apache Spark",
+      "Kafka",
+      "Airflow",
+      "ETL",
+      "Data Warehousing"
+    ],
+    "preferred_skills": [
+      "Snowflake",
+      "BigQuery",
+      "PostgreSQL",
+      "Docker",
+      "AWS",
+      "Git"
+    ],
+    "nice_to_have_skills": [
+      "Hadoop",
+      "Data Modeling",
+      "Redis",
+      "Kubernetes"
+    ]
+  },
+  {
+    "id": "ai_engineer",
+    "title": "AI & NLP Engineer",
+    "category": "Artificial Intelligence",
+    "seniority_level": "Senior",
+    "min_experience_years": 3,
+    "description": "AI & NLP Engineers build cutting-edge artificial intelligence applications utilizing NLP, Large Language Models (LLMs), Computer Vision, and Transformer architectures. Strong background in PyTorch, Hugging Face Transformers, LangChain, LlamaIndex, vector databases (Pinecone, ChromaDB), fine-tuning, RAG pipelines, and deploying AI solutions via FastAPI and Docker.",
+    "required_skills": [
+      "Python",
+      "PyTorch",
+      "NLP",
+      "Transformers",
+      "LLMs",
+      "LangChain",
+      "Deep Learning"
+    ],
+    "preferred_skills": [
+      "Hugging Face",
+      "Vector Databases",
+      "FastAPI",
+      "Docker",
+      "Git",
+      "Generative AI"
+    ],
+    "nice_to_have_skills": [
+      "LlamaIndex",
+      "Pinecone",
+      "ChromaDB",
+      "RAG"
+    ]
+  },
+  {
+    "id": "software_developer",
+    "title": "Software Developer (Backend / Full Stack)",
+    "category": "Software Engineering",
+    "seniority_level": "Mid Level",
+    "min_experience_years": 2,
+    "description": "Software Developers architect and build scalable, secure, and maintainable backend systems, microservices, and web APIs. Strong proficiency in Python, Java, Node.js, or Go, with frameworks like Django, FastAPI, Spring Boot, or Express. Deep knowledge of RESTful APIs, PostgreSQL/MySQL, Redis caching, Docker, Git version control, CI/CD pipelines, and clean code principles.",
+    "required_skills": [
+      "Python",
+      "REST APIs",
+      "PostgreSQL",
+      "FastAPI",
+      "Docker",
+      "Git"
+    ],
+    "preferred_skills": [
+      "Java",
+      "Node.js",
+      "Django",
+      "Microservices",
+      "Redis",
+      "CI/CD",
+      "Unit Testing"
+    ],
+    "nice_to_have_skills": [
+      "Kubernetes",
+      "AWS",
+      "GraphQL",
+      "gRPC"
+    ]
+  },
+  {
+    "id": "web_developer",
+    "title": "Web / Frontend Developer",
+    "category": "Software Engineering",
+    "seniority_level": "Junior",
+    "min_experience_years": 1,
+    "description": "Web Developers craft responsive, accessible, and performant user interfaces and single-page web applications. Proficient in HTML5, CSS3, JavaScript (ES6+), TypeScript, and modern frontend frameworks such as React, Next.js, or Vue.js. Experience with state management (Redux, Zustand), Tailwind CSS, REST/GraphQL API integration, responsive design, and frontend testing.",
+    "required_skills": [
+      "JavaScript",
+      "TypeScript",
+      "React",
+      "HTML5",
+      "CSS3",
+      "Responsive Design"
+    ],
+    "preferred_skills": [
+      "Next.js",
+      "Tailwind CSS",
+      "Redux",
+      "REST APIs",
+      "Git"
+    ],
+    "nice_to_have_skills": [
+      "Zustand",
+      "Vue.js",
+      "Webpack",
+      "GraphQL"
+    ]
+  },
+  {
+    "id": "mobile_developer",
+    "title": "Mobile App Developer",
+    "category": "Software Engineering",
+    "seniority_level": "Mid Level",
+    "min_experience_years": 2,
+    "description": "Mobile App Developers design and develop cross-platform and native mobile applications for iOS and Android. Experience with Flutter (Dart), React Native, Kotlin, or Swift. Strong understanding of mobile UI/UX guidelines, state management, REST API integration, push notifications, offline storage (SQLite, Realm), and App Store / Google Play deployment.",
+    "required_skills": [
+      "Flutter",
+      "Dart",
+      "React Native",
+      "Mobile Development",
+      "REST APIs",
+      "Git"
+    ],
+    "preferred_skills": [
+      "Kotlin",
+      "Swift",
+      "Firebase",
+      "SQLite"
+    ],
+    "nice_to_have_skills": [
+      "UI/UX Design",
+      "CI/CD",
+      "GraphQL"
+    ]
+  },
+  {
+    "id": "devops_engineer",
+    "title": "DevOps & Cloud Engineer",
+    "category": "Cloud & Infrastructure",
+    "seniority_level": "Senior",
+    "min_experience_years": 4,
+    "description": "DevOps Engineers automate infrastructure provisioning, continuous integration, and continuous deployment workflows. Deep experience with cloud platforms (AWS, GCP, Azure), Infrastructure as Code (Terraform), container orchestration (Docker, Kubernetes), CI/CD pipelines (GitHub Actions, GitLab CI, Jenkins), Linux administration, monitoring (Prometheus, Grafana), and security best practices.",
+    "required_skills": [
+      "AWS",
+      "Docker",
+      "Kubernetes",
+      "Terraform",
+      "CI/CD",
+      "Linux",
+      "Git"
+    ],
+    "preferred_skills": [
+      "GitHub Actions",
+      "Jenkins",
+      "Python",
+      "Bash",
+      "Prometheus",
+      "Grafana"
+    ],
+    "nice_to_have_skills": [
+      "GCP",
+      "Azure",
+      "Ansible",
+      "CloudWatch"
+    ]
+  },
+  {
+    "id": "cybersecurity_analyst",
+    "title": "Cybersecurity Analyst",
+    "category": "Security & Infrastructure",
+    "seniority_level": "Mid Level",
+    "min_experience_years": 2,
+    "description": "Cybersecurity Analysts protect networks, cloud environments, and systems from cyber threats and vulnerabilities. Experience with vulnerability assessment, SIEM tools (Splunk, Elastic SIEM), penetration testing, incident response, network security protocols, firewall configuration, compliance standards (SOC 2, ISO 27001), and security auditing using Python and Bash scripting.",
+    "required_skills": [
+      "Cybersecurity",
+      "Network Security",
+      "SIEM",
+      "Vulnerability Assessment",
+      "Incident Response",
+      "Firewalls",
+      "Linux"
+    ],
+    "preferred_skills": [
+      "Splunk",
+      "Penetration Testing",
+      "Python",
+      "Wireshark",
+      "Security Auditing"
+    ],
+    "nice_to_have_skills": [
+      "Bash",
+      "SOC 2",
+      "ISO 27001"
+    ]
+  },
+  {
+    "id": "systems_analyst",
+    "title": "Systems Analyst",
+    "category": "Information Technology",
+    "seniority_level": "Mid Level",
+    "min_experience_years": 3,
+    "description": "Systems Analysts evaluate IT systems, analyze business requirements, model workflows, and bridge the gap between technical teams and business stakeholders. Proficient in requirement gathering, UML modeling, system architecture documentation, SQL data querying, process automation, ERP workflows, and Agile/Scrum methodologies.",
+    "required_skills": [
+      "Systems Analysis",
+      "Requirements Gathering",
+      "SQL",
+      "System Architecture",
+      "Agile",
+      "Scrum"
+    ],
+    "preferred_skills": [
+      "UML",
+      "Business Process Modeling",
+      "Data Analysis",
+      "Jira",
+      "Documentation"
+    ],
+    "nice_to_have_skills": [
+      "Python",
+      "Excel",
+      "Confluence"
+    ]
+  },
+  {
+    "id": "database_administrator",
+    "title": "Database Administrator (DBA)",
+    "category": "Data & Infrastructure",
+    "seniority_level": "Senior",
+    "min_experience_years": 4,
+    "description": "Database Administrators maintain high availability, performance, and security of relational and NoSQL database management systems. Expertise in PostgreSQL, MySQL, Oracle, MongoDB, Redis, query optimization, indexing strategies, backup and disaster recovery, database replication, clustering, user access control, and cloud-managed databases (Amazon RDS, Cloud SQL).",
+    "required_skills": [
+      "PostgreSQL",
+      "MySQL",
+      "SQL",
+      "Database Administration",
+      "Query Optimization",
+      "Backup & Recovery",
+      "Linux"
+    ],
+    "preferred_skills": [
+      "MongoDB",
+      "Redis",
+      "Database Replication",
+      "Performance Tuning",
+      "AWS"
+    ],
+    "nice_to_have_skills": [
+      "Oracle",
+      "SQL Server",
+      "Docker",
+      "Python"
+    ]
+  }
+]
